@@ -3,7 +3,7 @@
     "description": "Call records viewer application",
     "type": "horde-application",
     "homepage": "https://www.horde.org",
-    "license": "TODO",
+    "license": "GPL-2.0-or-later",
     "authors": [
         {
             "name": "Jan Schneider",
