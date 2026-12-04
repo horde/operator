@@ -1,25 +1,14 @@
 ---
-1.0.0alpha2:
-  api: 1.0.0alpha1
+1.0.0-alpha4:
+  api: 1.0.0-alpha4
   state:
     release: alpha
     api: alpha
-  date: 2021-07-04
+  date: 2026-12-04
   license:
     identifier: TODO
-    uri: TODO
-  notes: |+
-1.0.0alpha1:
-  api: 1.0.0alpha1
-  state:
-    release: alpha
-    api: alpha
-  date: 2021-07-04
-  license:
-    identifier: TODO
-    uri: TODO
-  notes: |
-    [rla] Package for H6 / composer installer. Initial release.
+    uri: https://spdx.org/licenses/TODO.html
+  notes: Release version 1.0.0-alpha4
 1.0.0-alpha3:
   api: 1.0.0-alpha3
   state:
@@ -34,3 +23,24 @@
     Mark as a H6 app.
     Add CI job for satis repo update
     Development mode for operator-1.0.0alpha3
+1.0.0alpha2:
+  api: 1.0.0alpha1
+  state:
+    release: alpha
+    api: alpha
+  date: 2021-07-04
+  license:
+    identifier: TODO
+    uri: TODO
+  notes: ''
+1.0.0alpha1:
+  api: 1.0.0alpha1
+  state:
+    release: alpha
+    api: alpha
+  date: 2021-07-04
+  license:
+    identifier: TODO
+    uri: TODO
+  notes: |
+    [rla] Package for H6 / composer installer. Initial release.
