@@ -23,8 +23,8 @@ state:
   release: alpha
   api: alpha
 license:
-  identifier: TODO
-  uri: TODO
+  identifier: GPL-2.0-or-later
+  uri: https://spdx.org/licenses/GPL-2.0-or-later.html
 dependencies:
   required:
     php: ^7
